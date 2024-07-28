@@ -2,7 +2,7 @@
 
 This is the code for Skribbl.io Clone developed with Flutter, Node.js, MongoDB along with Mongoose!
 
-### Features:-
+### Features
 1. Users can create Room.
 2. Users can invite others to join their room.
 3. Users can join the Room.
